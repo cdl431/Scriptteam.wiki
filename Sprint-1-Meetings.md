@@ -1,6 +1,4 @@
 
-**Meeting Times & Discussions**
-
 **Overview**
 
 These meetings are for Intro to Software Engineering at Mississippi State University. These meetings should be happening about 2 times per week (including the lab that comes with the class) and are centered around a class project to design and develop an e-commerce platform. The members of the group having these meetings are Brayden Mendez, Thomas Nguyen, Nina Miles, Charles Lenson, and AJ Fletcher.
