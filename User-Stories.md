@@ -1,7 +1,7 @@
 <ins>**User Stories for EZ-Watch E-Commerce Platform**</ins> <br />
 <br />
 User Story 1: Guest browsing <br />
-User Story ID: <br />
+User Story ID: US-001 <br />
 Details:  As a guest user, I want to browse products without registering so that I can explore available items before creating an account. <br />
 
 User Story 2: User Registration and Login <br />
