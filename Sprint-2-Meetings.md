@@ -8,4 +8,4 @@ We updated the issues in the GitHub for us to divvy up the responsibilities list
 
 **Monday, February 24, 2025, from 3:30 to PM**
 
-Between meetings we got the class diagram as well as the 
+Between meetings we got the class diagram and the user stories completed. We reviewed them both and made small changes as a group. We also received more feedback on Sprint 1. Most of our shortcomings came because of items missing in our Github, so we got ourselves more familiar with the Github and began to fill in our mistakes. We went back and added issues for the things we did complete to receive full credit for Sprint 1.
