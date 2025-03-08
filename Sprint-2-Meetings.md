@@ -14,6 +14,6 @@ Between meetings we got the class diagram and the user stories completed. We rev
 
 We finally made the issues for Sprint 1 and figured out how to link them to commits. We then created the issues for the diagrams for Sprint 2. A couple of us started on the use cases and decided to split the classes into guest, admin, buyer, and seller. We decided who will be tackling which stories and the diagrams that come with them. For each story, each member will complete a sequence diagram and a combination of state and activity diagrams. Lastly, we decided to have the use case diagrams and the user story diagrams done before our next meeting on Monday.
 
-**Thursday, March 6, 2025, from 6:00 to **
+**Thursday, March 6, 2025, from 6:00 to 7:30 PM**
 
 After everyone finished up their respective diagrams, we came together to make sure everything on the rubric was completed. We then began to upload each of our diagrams as well as making corresponding pull requests for each one of them. This was a long process, but eventually all diagrams were put into a folder and all pull requests were completed. To finish up we made sure that all issues were resolved and checked off, copied every diagram into the wiki, and finalized this meeting log here.
