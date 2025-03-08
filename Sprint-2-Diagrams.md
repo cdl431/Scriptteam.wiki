@@ -21,38 +21,38 @@ This diagram outlines the registration and login process, showing interactions b
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/Screenshot%202025-03-06%20195421.png)
 
 User Story 2 Activity/State Diagram: <br/>
-A structured flowchart of the registration and login process, covering input validation and access to personalized features upon successful login.<br/>
+This diagram diaplys structured flowchart of the registration and login process, covering input validation and access to personalized features upon successful login.<br/>
 
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/Screenshot%202025-03-06%20195413.png)
 
 User Story 3 Sequence Diagram:<br/>
-Displays the process of filtering products, where user inputs (such as budget, brand, and item ID) affect product display. <br/>
+This Diagram displays the process of filtering products, where user inputs (such as budget, brand, and item ID) affect product display. <br/>
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/Screenshot%202025-03-07%20131203.png)
 
 User Story 3 Activity/State Diagram:<br/>
-Illustrates the states involved in product search and filtering, ensuring users can refine their search before viewing detailed product information.<br/>
+This diagram Illustrates the states involved in product search and filtering, ensuring users can refine their search before viewing detailed product information.<br/>
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/Screenshot%202025-03-06%20190422.png)
 
-User Story 4 Sequence Diagram:
-
+User Story 4 Sequence Diagram: <br/>
+This diagram details the process of a user selecting a product, prompting the system to query the database for product details and return the information. If the product is not found, the system displays an error message. <br/>
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/sequence%20diagram%20user%20story%204.png)
 
-User Story 4 Activity/State Diagram:
-
+User Story 4 Activity/State Diagram:<br/>
+This diagram represents the flow of retrieving product details, where the system fetches data from the database and either displays product information or an error message if the product is unavailable. <br/>
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/ActivityDiagram%20User%20story%204.png)
 
-User Story 5 Sequence Diagram:
-
+User Story 5 Sequence Diagram:<br/>
+This sequence diagram outlines the shopping cart process, showing how a user adds an item to the cart, updates the system, views the cart, and proceeds to checkout.<br/>
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/User_Story_5_Sequence_Diagram.PNG)
 
-User Story 5 Activity/State Diagram:
-
+User Story 5 Activity/State Diagram:<br/>
+The diagram below visually represents the states a user transitions through when adding an item to the cart, verifying cart details, and completing checkout. <br/>
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/User_Story_5_State_Activity_Diagram.PNG)
 
-Architecture Diagram:
-
+Architecture Diagram: <br/>
+This diagram provides an overview of the website structure, showing how different pages like the Home, Shopping, Account, and Login pages are interconnected and interact with the browser and user registration module.<br/>
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/architecture%20diagram.png)
 
-Component Diagram:
-
+Component Diagram: <br/>
+This Diagram shows the system’s architecture, breaking it into frontend, backend API, and external services. The frontend handles UI interactions, the backend manages API calls, and external components like the SQL database and payment service handle transactions and data storage. <br/>
 ![](https://github.com/cdl431/Scriptteam/blob/main/Diagrams/component%20diagram.png)
